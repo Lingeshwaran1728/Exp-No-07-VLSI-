@@ -97,8 +97,14 @@ endmodule
 
 ## Simulation Results
 
+<img width="1920" height="1080" alt="4 bit adder sim result" src="https://github.com/user-attachments/assets/9d8f3359-e514-42cb-b82b-2866d461a658" />
+
+
+
 
 ### Simulation Waveforms
+<img width="1080" height="563" alt="image" src="https://github.com/user-attachments/assets/e98db3e7-8792-41fb-8d99-cb4daa598bdf" />
+
 
 
 
