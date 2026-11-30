@@ -96,9 +96,11 @@ endmodule
 
 
 ## Simulation Results
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/72661e1f-6392-4b27-ab19-07d295a2671f" />
 
 
 ### Simulation Waveforms
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/68af1331-f68b-437b-a08f-3ca81695b392" />
 
 
 
