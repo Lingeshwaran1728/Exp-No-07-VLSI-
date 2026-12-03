@@ -95,10 +95,12 @@ endmodule
 ![image](https://github.com/user-attachments/assets/567af4cf-875d-448b-b616-40e450d5bbde)
 
 
-## Simulation Results
 
 
 ### Simulation Waveforms
+
+<img width="1916" height="1056" alt="exp-7" src="https://github.com/user-attachments/assets/5f228e5c-137d-4ac8-8ec0-493244e589c6" />
+
 
 
 
